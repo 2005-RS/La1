@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>HackerRank1.Application</RootNamespace>
+    <AssemblyName>HackerRank1.Application</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\HackerRank1.Domain\HackerRank1.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
