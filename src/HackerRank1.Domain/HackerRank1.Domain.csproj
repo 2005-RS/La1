@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>HackerRank1.Domain</RootNamespace>
+    <AssemblyName>HackerRank1.Domain</AssemblyName>
+  </PropertyGroup>
+
+</Project>
